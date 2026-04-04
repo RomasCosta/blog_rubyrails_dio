@@ -1,0 +1,12 @@
+<h1>Livros lidos em 2026 - Lista</h1>
+
+<%= link_to "Novo Livro", new_livro_path %>
+
+
+<div id="livros">
+  <% @livros.each do |livro| %>
+    <div>
+         <%= link_to livro.name, livro_path(livro.id) %>
+    </div>
+  <% end %>
+</div>

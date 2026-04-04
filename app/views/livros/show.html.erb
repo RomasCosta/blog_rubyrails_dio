@@ -1,0 +1,7 @@
+<h1><%= @livro.name %></h1>
+
+<%= link_to "Back", livros_path %>
+
+<%= link_to "Edit", edit_livro_path(@livro) %>
+
+<%= button_to "Delete", @livro, method: :delete, data: { turbo_confirm: "Você tem certeza?" } %>
